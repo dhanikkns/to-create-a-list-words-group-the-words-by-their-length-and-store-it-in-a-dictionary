@@ -1,0 +1,14 @@
+words=[]
+  n=int(input("enter the numbers of words"))
+for i in range (n):
+  words=input("enter a word")
+  words.append(word)
+  words_dict ={}
+for w in words:
+  length=len(w)
+  if len in word_dict:
+  word_dict[length].append
+else:
+  word_dict[length]=[w]
+  print("words grouped by length")
+  print(word_dict)
